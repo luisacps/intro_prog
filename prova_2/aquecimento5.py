@@ -21,9 +21,11 @@ def pontua_equipes(lista_equipes):
 
     for i in range(len(lista_equipes)):
         lista_pontuacoes = []
+
         for j in range(len(lista_equipes[i])):
             ponto = calcula_pontuacao(lista_equipes[i][j])
             lista_pontuacoes.append(ponto)
+
         matriz_pontuacoes.append(lista_pontuacoes)
 
     return matriz_pontuacoes
@@ -31,7 +33,7 @@ def pontua_equipes(lista_equipes):
 def analisa_resultados(lista_pontuacoes):
     pontuacao_total = 0
     qtd_equipes_10_pt = 0
-    maior_pontuacao = pontuacao_total
+    maior_pontuacao = 0
 
     for i in range(len(lista_pontuacoes)):
         for j in range(len(lista_pontuacoes[i])):
