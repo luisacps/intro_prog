@@ -1,3 +1,8 @@
+def reordena_lista(lista):
+    primeiro_elemento = lista[0]
+    lista.append(primeiro_elemento)
+    lista.pop(0)
+
 def descartes_e_resto(lista_cartas):
 
     descartes = []
@@ -6,14 +11,7 @@ def descartes_e_resto(lista_cartas):
         descartes.append(lista_cartas[0])
         lista_cartas.pop(0)
 
-        novo_primeiro_elemento = lista_cartas[0]
-        print(novo_primeiro_elemento)
-
-        #indice_ultima_carta = len(lista_cartas)-1
-
-        #antiga_ultima_carta = lista_cartas[indice_ultima_carta]
-        #lista_cartas[indice_ultima_carta] = lista_cartas[0]
-        #lista_cartas[0] = antiga_ultima_carta
+        reordena_lista(lista_cartas)
 
     print(f'Cartas descartadas: {descartes}')
     print(f'Carta restante: {lista_cartas[0]}')
